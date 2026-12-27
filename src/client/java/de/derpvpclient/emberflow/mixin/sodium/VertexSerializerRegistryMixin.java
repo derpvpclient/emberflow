@@ -2,7 +2,7 @@ package de.derpvpclient.emberflow.mixin.sodium;
 
 import com.llamalad7.mixinextras.injector.wrapmethod.WrapMethod;
 import com.llamalad7.mixinextras.injector.wrapoperation.Operation;
-import com.mojang.renderpearl.api.vertex.VertexFormat;
+import com.mojang.blaze3d.vertex.VertexFormat;
 import de.derpvpclient.emberflow.EmberflowConfig;
 import de.derpvpclient.emberflow.RecentSerializer;
 import net.caffeinemc.mods.sodium.api.vertex.serializer.VertexSerializer;

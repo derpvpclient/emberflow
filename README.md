@@ -1,6 +1,6 @@
 # Emberflow
 
-Optimizes Minecraft 26.3 (Fabric) with Vitrail on Vulkan: faster mobs and mob shadows, without changing the image.
+Optimizes Minecraft 26.4 (Fabric) with Vitrail on Vulkan: faster mobs and mob shadows, without changing the image.
 
 - Download: [Modrinth](https://modrinth.com/mod/emberflow)
 - Settings: Video Settings → Emberflow, or Mod Menu
